@@ -1,0 +1,10 @@
+# Local machine paths & personal configs (do not commit)
+config/projects.local.md
+*.local.md
+.env
+.env.local
+
+# Temporary Office/Excel lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
