@@ -8,3 +8,6 @@ config/projects.local.md
 ~$*.xlsx
 ~$*.docx
 ~$*.pptx
+
+# Generated PDF exports
+*.pdf
